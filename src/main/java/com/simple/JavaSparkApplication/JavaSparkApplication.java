@@ -9,21 +9,9 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class JavaSparkApplication implements CommandLineRunner {
-
-	@Autowired
-	private CsvTransformService csvTransformService;
-	private static final Logger log = LoggerFactory.getLogger(JavaSparkApplication.class);
-
+public class JavaSparkApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(JavaSparkApplication.class, args);
-	}
-
-	@Override
-	public void run(String... args) throws Exception {
-		log.info("Starting the CSV TRANSFORMER SERVICE APPLICATION");
-		String result = csvTransformService.transformCsv();
-		log.info(result);
 	}
 }
